@@ -4,7 +4,7 @@
   Automation &amp; AI builder from Mendoza, Argentina.<br>
   <a href="https://agentediario.com"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-agentediario.com-22d3ee?style=flat-square"></a>
   <a href="https://agentediario.beehiiv.com"><img alt="Newsletter" src="https://img.shields.io/badge/newsletter-Agente%20Diario-f59e0b?style=flat-square"></a>
-  <a href="https://n8n.io/workflows/21114"><img alt="n8n template" src="https://img.shields.io/badge/n8n-approved%20template-ea4b71?style=flat-square"></a>
+  <a href="https://n8n.io/creators/agentediario"><img alt="Verified n8n creator" src="https://img.shields.io/badge/n8n-verified%20creator-ea4b71?style=flat-square"></a>
 </p>
 
 ## About
@@ -12,7 +12,7 @@
 I've worked as an accounting admin since 2013. Since 2023 I also build automations at an accounting firm in Mendoza, Argentina, using **n8n, Python, Apps Script and AI agents**.
 
 - I built a **Python engine that extracts data from bank statements** (private, used in production).
-- I'm an **n8n creator**: my [bank-statement-to-Google-Sheets template](https://n8n.io/workflows/21114) is approved in the official n8n gallery.
+- I'm a **verified n8n creator** ([Agente Diario](https://n8n.io/creators/agentediario)), with 3 templates approved in the official n8n gallery: [bank statements to Google Sheets](https://n8n.io/workflows/21114), [NPS feedback triage](https://n8n.io/workflows/24281) and [building maintenance triage from WhatsApp](https://n8n.io/workflows/26786).
 - I like agents that ask a human before they act, log what they did, and report their own errors.
 
 ## Projects
@@ -33,4 +33,4 @@ I've worked as an accounting admin since 2013. Since 2023 I also build automatio
 
 - 🌐 Portfolio: [agentediario.com](https://agentediario.com)
 - 📰 Newsletter: [agentediario.beehiiv.com](https://agentediario.beehiiv.com)
-- ⚙️ n8n template: [n8n.io/workflows/21114](https://n8n.io/workflows/21114)
+- ⚙️ Verified n8n creator: [n8n.io/creators/agentediario](https://n8n.io/creators/agentediario) (templates [21114](https://n8n.io/workflows/21114), [24281](https://n8n.io/workflows/24281), [26786](https://n8n.io/workflows/26786))
